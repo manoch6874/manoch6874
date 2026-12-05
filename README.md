@@ -22,6 +22,7 @@
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manoch6874&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer&animation=twinkling" />
 </p>
