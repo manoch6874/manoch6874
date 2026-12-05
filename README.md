@@ -23,5 +23,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer&animation=twinkling" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" />
 </p>
