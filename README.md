@@ -23,5 +23,5 @@
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manoch6874&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" />
 </p>
