@@ -1,3 +1,4 @@
+```html
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=200&section=header&text=MANOCH&fontColor=FFFFFF&fontSize=64&fontAlignY=45&desc=%E2%80%94%20builder%20%C2%B7%20explorer%20%C2%B7%20open-source%20%E2%80%94&descColor=9E9E9E&descSize=16&descAlignY=68" />
 </p>
@@ -22,7 +23,23 @@
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
+<br/>
+
+<p align="center">
+  <a href="https://manoch777.github.io/Minimalistic-Clock/">
+    <img src="https://img.shields.io/badge/◷_MINIMALISTIC_CLOCK-000000?style=for-the-badge&logo=clockify&logoColor=white" />
+  </a>
+  <br/>
+  <sub>TIME IS THE ONLY THING YOU CAN'T REBUILD.</sub>
+  <br/>
+  <a href="https://github.com/manoch777/Minimalistic-Clock">
+    <sub>Explore the Clock Project ↗</sub>
+  </a>
+</p>
+
+<br/>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer&animation=twinkling" />
 </p>
+```
