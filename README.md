@@ -23,21 +23,16 @@
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-<br/>
-
 <p align="center">
   <img src="https://readmeme.eu.cc/api/time.svg?theme=terminal&timezone=Asia/Tehran&timeFormat=24h&showSeconds=1&showDate=0&showDay=0&label=" />
 </p>
 
 <p align="center">
   <a href="https://github.com/manoch777/Minimalistic-Clock">
-    <img src="https://img.shields.io/badge/MINIMALISTIC_CLOCK-000000?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/MINIMALISTIC_CLOCK-000000?style=for-the-badge&logo=clockify&logoColor=white" />
   </a>
 </p>
-
-<br/>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer&animation=twinkling" />
 </p>
-```
