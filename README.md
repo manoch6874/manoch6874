@@ -1,4 +1,4 @@
-```html
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=200&section=header&text=MANOCH&fontColor=FFFFFF&fontSize=64&fontAlignY=45&desc=%E2%80%94%20builder%20%C2%B7%20explorer%20%C2%B7%20open-source%20%E2%80%94&descColor=9E9E9E&descSize=16&descAlignY=68" />
 </p>
