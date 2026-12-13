@@ -26,14 +26,12 @@
 <br/>
 
 <p align="center">
-  <a href="https://manoch777.github.io/Minimalistic-Clock/">
-    <img src="https://img.shields.io/badge/◷_MINIMALISTIC_CLOCK-000000?style=for-the-badge&logo=clockify&logoColor=white" />
-  </a>
-  <br/>
-  <sub>TIME IS THE ONLY THING YOU CAN'T REBUILD.</sub>
-  <br/>
+  <img src="https://readmeme.eu.cc/api/time.svg?theme=terminal&timezone=Asia/Tehran&timeFormat=24h&showSeconds=1&showDate=1&showDay=1&label=MANOCH+LOCAL+TIME" />
+</p>
+
+<p align="center">
   <a href="https://github.com/manoch777/Minimalistic-Clock">
-    <sub>Explore the Clock Project ↗</sub>
+    <img src="https://img.shields.io/badge/MINIMALISTIC_CLOCK-000000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
