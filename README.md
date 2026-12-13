@@ -26,7 +26,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://readmeme.eu.cc/api/time.svg?theme=terminal&timezone=Asia/Tehran&timeFormat=24h&showSeconds=1&showDate=1&showDay=1&label=MANOCH+LOCAL+TIME" />
+  <img src="https://readmeme.eu.cc/api/time.svg?theme=terminal&timezone=Asia/Tehran&timeFormat=24h&showSeconds=1&showDate=0&showDay=0&label=" />
 </p>
 
 <p align="center">
